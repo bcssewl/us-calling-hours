@@ -1,0 +1,34 @@
+{
+  "name": "us-calling-hours",
+  "version": "0.1.0",
+  "description": "US area-code lookup and sales calling/texting window checks, zero runtime dependencies",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "data"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/index.test.js"
+  },
+  "keywords": [
+    "area-codes",
+    "calling-hours",
+    "sms",
+    "timezone",
+    "nanp"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "^5.9.3"
+  }
+}

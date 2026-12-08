@@ -1,0 +1,825 @@
+code,city,source
+201,"Bayonne",table
+201,"Union City",table
+201,"Jersey City",table
+202,"Washington",table
+203,"Danbury",table
+203,"Stamford",table
+203,"Milford",table
+204,"Winnipeg",table
+204,"Brandon",table
+205,"Jasper",table
+205,"Clanton",table
+205,"Birmingham",table
+206,"Seattle",table
+207,"Portland",table
+208,"Boise",table
+208,"Idaho Falls",table
+208,"Pocatello",table
+209,"Merced",table
+209,"Turlock",table
+209,"Modesto",table
+210,"San Antonio",table
+212,"New York City",table
+213,"Los Angeles",table
+214,"Dallas",table
+215,"Philadelphia",table
+215,"Levittown",table
+216,"Cleveland",table
+216,"Euclid",table
+216,"Lakewood",table
+217,"Champaign",table
+217,"Decatur",table
+217,"Springfield",table
+218,"Duluth",table
+218,"Roseau",table
+218,"Moorhead",table
+219,"Gary",table
+219,"Hammond",table
+220,"Athens",fallback
+223,"Lancaster",fallback
+224,"Evanston",table
+224,"Arlington Heights",table
+224,"Skokie",table
+225,"Baton Rouge",table
+226,"Windsor",table
+226,"London",table
+226,"Kitchener",table
+227,"Silver Spring",table
+228,"Biloxi",table
+228,"Gulfport",table
+229,"Thomasville",table
+229,"Moultrie",table
+229,"Cairo",table
+231,"Grant",table
+234,"Akron",table
+234,"Canton",table
+234,"Youngstown",table
+236,"Vancouver",table
+239,"Cape Coral",table
+240,"Bethesda",table
+240,"Aspen Hill",table
+240,"Frederick",table
+242,"Nassau",table
+242,"Freeport",table
+246,"Bridgetown",table
+248,"Pontiac",table
+248,"Southfield",table
+248,"Farmington Hills",table
+249,"Sault Ste. Marie",table
+250,"Victoria",table
+251,"Mobile",table
+252,"Elizabeth City",table
+252,"New Bern",table
+252,"Rocky Mount",table
+253,"Tacoma",table
+253,"Kent",table
+254,"Eastland",table
+254,"Hamilton",table
+256,"Decatur",table
+256,"Huntsville",table
+260,"Fort Wayne",table
+262,"Kenosha",table
+262,"Racine",table
+264,"St. John's",table
+267,"Philadelphia",table
+267,"Levittown",table
+268,"St. John's",table
+269,"Battle Creek",table
+269,"Sturgis",table
+269,"Allegan",table
+270,"Henderson",table
+270,"Owensboro",table
+270,"Paducah",table
+272,"Back Mountain",fallback
+274,"Green Bay",table
+276,"Danville",table
+278,"Ann Arbor",table
+279,"Arden-Arcade",fallback
+281,"Missouri City",table
+281,"Baytown",table
+281,"The Woodlands",table
+283,"Cincinnati",table
+284,"Road Town",table
+289,"Vaughan",table
+289,"Brampton",table
+289,"Mississauga",table
+301,"Bethesda",table
+301,"Gaithersburg",table
+301,"Bowie",table
+302,"Wilmington",table
+302,"Dover",table
+302,"Newark",table
+303,"Aurora",table
+303,"Boulder",table
+303,"Westminster",table
+304,"Charleston",table
+304,"Huntington",table
+304,"Parkersburg",table
+305,"Hialeah",table
+305,"Miami",table
+305,"Miami Beach",table
+306,"Regina",table
+306,"Saskatoon",table
+307,"Gillette",table
+307,"Laramie",table
+307,"Cheyenne",table
+308,"Kearney",table
+309,"Rock Island",table
+309,"Pekin",table
+309,"Bloomington",table
+310,"Los Angeles",table
+312,"Chicago",table
+313,"Detroit",table
+313,"Dearborn",table
+314,"St. Louis",table
+314,"Florissant",table
+315,"Utica",table
+315,"Syracuse",table
+316,"Wichita",table
+317,"Indianapolis",table
+318,"Monroe",table
+318,"Shreveport",table
+318,"Bossier City",table
+319,"Iowa City",table
+319,"Cedar Rapids",table
+320,"Little Falls",table
+320,"Alexandria",table
+321,"Palm Bay",table
+321,"Melbourne",table
+321,"Orlando",table
+323,"Los Angeles",table
+325,"Abilene",table
+325,"San Angelo",table
+326,"Dayton",fallback
+327,"Jonesboro",fallback
+330,"Akron",table
+330,"Canton",table
+330,"Youngstown",table
+331,"Aurora",table
+331,"Wheaton",table
+331,"Naperville",table
+332,"Manhattan",fallback
+334,"Dothan",table
+334,"Auburn",table
+334,"Montgomery",table
+336,"High Point",table
+336,"Kernersville",table
+336,"Winston-Salem",table
+337,"Lake Charles",table
+337,"Lafayette",table
+339,"Waltham",table
+339,"Weymouth",table
+339,"Medford",table
+340,"Charlotte Amalie",table
+341,"Oakland",table
+343,"Ottawa",table
+345,"George Town",table
+346,"Alvin",fallback
+347,"Queens",table
+347,"Brooklyn",table
+347,"Staten Island",table
+351,"Haverhill",table
+351,"Lowell",table
+351,"Lawrence",table
+352,"Gainesville",table
+352,"Spring Hill",table
+360,"Bellingham",table
+360,"Vancouver",table
+361,"Victoria",table
+361,"Corpus Christi",table
+364,"Owensboro",table
+369,"Santa Rosa",table
+380,"Columbus",table
+385,"West Valley City",table
+385,"West Jordan",table
+385,"Salt Lake City",table
+386,"Daytona Beach",table
+401,"Warwick",table
+401,"Providence",table
+401,"Pawtucket",table
+402,"Omaha",table
+402,"Lincoln",table
+402,"Columbus",table
+403,"Calgary",table
+403,"Lethbridge",table
+403,"Red Deer",table
+404,"Atlanta",table
+404,"Sandy Springs",table
+405,"Stillwater",table
+405,"Norman",table
+405,"Oklahoma City",table
+406,"Missoula",table
+406,"Billings",table
+406,"Helena",table
+407,"Deltona",table
+407,"Altamonte Springs",table
+407,"Sanford",table
+408,"Gilroy",table
+408,"Los Gatos",table
+408,"Sunnyvale",table
+409,"Galveston",table
+409,"Beaumont",table
+410,"Dundalk",table
+410,"Columbia",table
+410,"Baltimore",table
+411,"Directory Assistance",table
+412,"Pittsburgh",table
+413,"Pittsfield",table
+413,"Northampton",table
+413,"Westfield",table
+414,"West Allis",table
+414,"Milwaukee",table
+415,"San Francisco",table
+416,"Toronto",table
+417,"Springfield",table
+418,"Levis",table
+418,"Quebec City",table
+419,"Toledo",table
+423,"Johnson City",table
+423,"Kingsport",table
+423,"Chattanooga",table
+424,"Compton",table
+424,"Beverly Hills",table
+424,"West Los Angeles",table
+425,"Bellevue",table
+425,"Everett",table
+425,"Renton",table
+430,"Tyler",table
+430,"Longview",table
+432,"Odessa",table
+432,"Midland",table
+434,"Lynchburg",table
+435,"Cedar City",table
+435,"St. George",table
+438,"Montreal",table
+440,"Elyria",table
+440,"Cleveland",table
+440,"Lorain",table
+441,"Pembroke",table
+442,"Encinitas",table
+442,"Escondido",table
+442,"Carlsbad",table
+443,"Dundalk",table
+443,"Baltimore",table
+443,"Ellicott City",table
+445,"Philadelphia",table
+447,"Champaign",table
+450,"St. Jean Sur Richelieu",table
+450,"Repentigny",table
+450,"Terrebone",table
+456,"NANP Inbound Call Routing",table
+458,"Eugene",table
+463,"Carmel",fallback
+464,"Cicero",table
+469,"Mckinney",table
+469,"Grand Prairie",table
+469,"Irving",table
+470,"Atlanta",table
+473,"St. George's",table
+475,"Danbury",table
+475,"Stamford",table
+475,"Milford",table
+478,"Macon",table
+479,"Fayetteville",table
+479,"Fort Smith",table
+480,"Scottsdale",table
+480,"Mesa",table
+480,"Phoenix",table
+484,"Allentown",table
+484,"Bethlehem",table
+484,"Reading",table
+500,"Personal Communication Sercives",table
+501,"Little Rock",table
+502,"Louisville",table
+503,"Gresham",table
+503,"Beaver",table
+503,"Salem",table
+504,"New Orleans",table
+504,"Metairie",table
+504,"Kenner",table
+505,"Farmington",table
+505,"Santa Fe",table
+505,"Albuquerque",table
+506,"St. John",table
+506,"Moncton",table
+506,"Fredricton",table
+507,"Worthington",table
+507,"Mankato",table
+507,"Austin",table
+508,"Cambridge",table
+508,"Plymouth",table
+508,"Fall River",table
+509,"Yakima",table
+509,"Kennewick",table
+509,"Spokane",table
+510,"Castro Valley",table
+510,"Fremont",table
+510,"Berkeley",table
+511,"Transportation",table
+511,"Traffic",table
+511,"& Weather Info",table
+512,"Austin",table
+513,"Cincinnati",table
+513,"Hamilton",table
+514,"Montreal",table
+515,"Iowa City",table
+515,"Ames",table
+516,"Garden City",table
+516,"Glen Cove",table
+516,"Valley Stream",table
+517,"Coldwater",table
+517,"Howell",table
+517,"Charlotte",table
+518,"Schenectady",table
+518,"Albany",table
+519,"Windsor",table
+519,"London",table
+519,"Kitchener",table
+520,"Catalina Foothills",table
+520,"Tucson",table
+520,"Yuma",table
+530,"Redding",table
+530,"Davis",table
+530,"Placerville",table
+531,"Omaha",table
+533,"Personal Communication Services",table
+534,"Eau Claire",table
+539,"Bartlesville",fallback
+540,"Blacksburg",table
+540,"Fredericksburg",table
+540,"Harrisonburg",table
+541,"Eugene",table
+541,"Bend",table
+541,"Pendleton",table
+551,"Bayonne",table
+551,"Union City",table
+551,"Jersey City",table
+555,"Directory Assistance",table
+557,"St. Louis",table
+559,"Clovis",table
+559,"Fresno",table
+559,"Visalia",table
+561,"Delray Beach",table
+561,"Boca Raton",table
+561,"West Palm Beach",table
+562,"Bellflower",table
+562,"La Habra",table
+562,"Whittier",table
+563,"Davenport",table
+563,"Dubuque",table
+564,"Seattle",table
+567,"Toledo",table
+570,"Scranton",table
+571,"Reston",table
+571,"Alexandria",table
+571,"Arlington",table
+573,"Columbia",table
+574,"South Bend",table
+574,"Elkhart",table
+575,"Las Cruces",table
+575,"Alamogordo",table
+575,"Roswell",table
+579,"Terrebone",table
+580,"Lawton",table
+581,"Levis",table
+581,"Quebec City",table
+585,"Arcade",table
+585,"Rochester",table
+586,"Warren",table
+586,"Sterling Heights",table
+587,"Calgary",table
+587,"Edmonton",table
+600,"Specialized Telecom Services",table
+601,"Meridian",table
+601,"Vicksburg",table
+601,"Hattiesburg",table
+602,"Phoenix",table
+603,"Merrimack",table
+603,"Manchester",table
+603,"Nashua",table
+604,"Burnaby",table
+604,"Coquitlam",table
+604,"Richmond",table
+605,"Sioux Falls",table
+605,"Rapid City",table
+606,"Ashland",table
+607,"Elmira",table
+607,"Norwich",table
+607,"Oneonta",table
+608,"La Crosse",table
+608,"Madison",table
+608,"Janesville",table
+609,"Sea Isle City",table
+609,"Woodbury",table
+609,"Plainsboro",table
+610,"Allentown",table
+610,"Bethlehem",table
+610,"Reading",table
+611,"Special Applications",table
+612,"Minneapolis",table
+613,"Ottawa",table
+613,"Kingston",table
+614,"Westerville",table
+614,"Columbus",table
+615,"Murfreesboro",table
+615,"Nashville",table
+616,"Grand Rapids",table
+616,"Wyoming",table
+617,"Newton",table
+617,"Cambridge",table
+617,"Boston",table
+618,"Alton",table
+619,"Chula Vista",table
+619,"San Diego",table
+620,"Dodge City",table
+623,"Phoenix",table
+626,"Baldwin Park",table
+626,"Monterey Park",table
+626,"Pasadena",table
+627,"Santa Rosa",table
+628,"San Francisco",table
+629,"Brentwood",fallback
+630,"Oswego",table
+630,"Naperville",table
+630,"Roselle",table
+631,"Babylon",table
+631,"Brookhaven",table
+631,"Brentwood",table
+636,"St. Peters",table
+636,"St. Charles",table
+640,"Allentown",fallback
+641,"Mason City",table
+646,"New York City",table
+647,"Toronto",table
+649,"Cockburn Town",table
+649,"Providenciales",table
+650,"South San Francisco",table
+650,"Daly City",table
+650,"Mountain View",table
+651,"St. Paul",table
+657,"Anaheim",table
+657,"Santa Ana",table
+657,"Fullerton",table
+659,"Birmingham",table
+660,"Marshall",table
+661,"Shafter",table
+661,"Palmdale",table
+661,"Santa Clarita",table
+662,"Starkville",table
+664,"Brades Estate",table
+667,"Baltimore",table
+669,"San Jose",table
+670,"Saipan",table
+671,"Hagatna",table
+678,"Atlanta",table
+678,"Sandy Springs",table
+678,"Marietta",table
+679,"Detroit",table
+680,"Auburn",fallback
+681,"Charleston",table
+681,"Huntington",table
+682,"North Richland Hills",table
+682,"Fort Worth",table
+682,"Arlington",table
+684,"Pago Pago",table
+684,"Tafuna",table
+689,"Orlando",table
+700,"Interexchange Carriers",table
+701,"Bismarck",table
+701,"Stanley",table
+701,"Fargo",table
+702,"Henderson",table
+702,"North Las Vegas",table
+702,"Las Vegas",table
+703,"Reston",table
+703,"Alexandria",table
+703,"Arlington",table
+704,"Charlotte",table
+704,"Gastonia",table
+704,"Concord",table
+705,"Sault Ste. Marie",table
+706,"Dahlonega",table
+706,"Athens",table
+706,"Augusta",table
+707,"Fairfield",table
+707,"Clearlake Oaks",table
+707,"Santa Rosa",table
+708,"Orland Park",table
+708,"Berwyn",table
+708,"Oak Lawn",table
+709,"St. John's",table
+710,"U.S. Federal Government Official Use",table
+711,"Telecommunications Relay Service",table
+712,"Sioux City",table
+712,"Council Bluffs",table
+713,"Pasadena",table
+713,"Houston",table
+714,"Anaheim",table
+714,"Garden Grove",table
+714,"Buena Park",table
+715,"Eau Claire",table
+715,"Chippewa Falls",table
+716,"Chautauqua",table
+716,"Cattaraugus",table
+716,"Niagara Falls",table
+717,"Lancaster",table
+718,"Queens",table
+718,"Bellerose",table
+718,"Brooklyn",table
+719,"Pueblo",table
+719,"Alamosa",table
+719,"Leadville",table
+720,"Boulder",table
+720,"Westminster",table
+720,"Denver",table
+721,"Marigot",table
+721,"Philipsburg",table
+724,"New Castle",table
+725,"Henderson",fallback
+726,"San Antonio",fallback
+727,"St. Petersburg",table
+727,"Palm Harbor",table
+727,"Clearwater",table
+730,"Alton",table
+731,"Jackson",table
+732,"Toms River",table
+732,"Brick Township",table
+732,"Edison",table
+734,"Westland",table
+734,"Canton",table
+734,"Livonia",table
+737,"Austin",table
+740,"Lancaster",table
+740,"Athens",table
+743,"Greensboro",fallback
+747,"Burbank",table
+747,"Glendale",table
+752,"Anaheim",table
+754,"Coral Springs",table
+754,"Fort Lauderdale",table
+754,"Hollywood",table
+757,"Newport News",table
+757,"Suffolk",table
+757,"Norfolk",table
+758,"Castries",table
+758,"Gros Islet",table
+760,"Encinitas",table
+760,"Escondido",table
+760,"Carlsbad",table
+762,"Athens",table
+762,"Augusta",table
+762,"Columbus",table
+763,"Brooklyn Park",table
+763,"Plymouth",table
+763,"Maple Grove",table
+764,"Daly City",table
+765,"Kokomo",table
+765,"Marion",table
+765,"Richmond",table
+767,"Roseau",table
+769,"Hattiesburg",table
+769,"Natchez",table
+769,"Jackson",table
+770,"Atlanta",table
+770,"Marietta",table
+770,"Roswell",table
+772,"Port St. Lucie",table
+773,"Chicago",table
+774,"Framingham",table
+774,"Plymouth",table
+774,"Brockton",table
+775,"Reno",table
+775,"Sparks",table
+775,"Carson City",table
+778,"Burnaby",table
+778,"Vancouver",table
+778,"Surrey",table
+779,"Joliet",table
+779,"Rockford",table
+780,"Edmonton",table
+780,"St. Albert",table
+781,"Waltham",table
+781,"Weymouth",table
+781,"Medford",table
+784,"Kingstown",table
+785,"Abilene",table
+785,"Lawrence",table
+785,"Topeka",table
+786,"Hialeah",table
+786,"Miami",table
+786,"Miami Beach",table
+787,"San Juan",table
+800,"Toll Free Service",table
+801,"Salt Lake City",table
+801,"Ogden",table
+801,"Provo",table
+802,"Brattleboro",table
+802,"Rutland",table
+802,"Bennington",table
+803,"Rock Hill",table
+803,"Columbia",table
+804,"Tuckahoe",table
+804,"Mechanicsville",table
+804,"Richmond",table
+805,"Camarillo",table
+805,"Oxnard",table
+805,"Simi Valley",table
+806,"Amarillo",table
+806,"Lubbock",table
+807,"Thunber Bay",table
+808,"Honolulu",table
+809,"Santo Domingo",table
+810,"Flint",table
+811,"Special Applications",table
+812,"Evansville",table
+812,"Terre Haute",table
+812,"Bloomington",table
+813,"Tampa",table
+814,"Erie",table
+815,"Joliet",table
+815,"Rockford",table
+816,"St. Joseph",table
+816,"Kansas City",table
+816,"Lees Summit",table
+817,"North Richland Hills",table
+817,"Fort Worth",table
+817,"Arlington",table
+818,"Burbank",table
+818,"Calabasas",table
+818,"La Canada Flintridge",table
+819,"Shawinigan",table
+819,"Sherbrooke",table
+819,"Trois Rivieres",table
+820,"Camarillo",fallback
+822,"Toll Free Service",table
+828,"Asheville",table
+829,"Santo Domingo",table
+830,"Medina",table
+831,"Santa Cruz",table
+831,"Salinas",table
+832,"Sugar Land",table
+832,"Missouri City",table
+832,"Baytown",table
+833,"Toll Free Service",table
+835,"Bethlehem",table
+838,"Albany",fallback
+839,"Columbia",fallback
+843,"North Charleston",table
+843,"Charleston",table
+843,"Myrtle Beach",table
+844,"Toll Free Service",table
+845,"Kingston",table
+847,"Evanston",table
+847,"Des Plaines",table
+847,"Arlington Heights",table
+848,"Toms River",table
+848,"Brick Township",table
+848,"Edison",table
+849,"Santo Domingo",table
+850,"Pensacola",table
+850,"Tallahassee",table
+854,"Charleston",fallback
+855,"Toll Free Service",table
+856,"Camden",table
+856,"Vineland",table
+857,"Cambridge",table
+857,"Quincy",table
+857,"Brookline",table
+858,"San Diego",table
+859,"Lexington",table
+860,"Bristol",table
+860,"Manchester",table
+860,"West Hartford",table
+862,"East Orange",table
+862,"Wayne",table
+862,"Clifton",table
+863,"Lakeland",table
+864,"Greenville",table
+865,"Knoxville",table
+866,"Toll Free Service",table
+867,"White Horse",table
+867,"Yellowknife",table
+868,"Chaguanas",table
+868,"Port of Spain",table
+868,"San Fernando",table
+869,"Charlestown",table
+869,"Basseterre",table
+870,"West Memphis",table
+870,"Jonesboro",table
+872,"Chicago",table
+876,"Kingston",table
+877,"Toll Free Service",table
+878,"Pittsburgh",table
+880,"Toll Free Service",table
+881,"Toll Free Service",table
+882,"Toll Free Service",table
+888,"Toll Free Service",table
+898,"General Purpose Code",table
+901,"Memphis",table
+902,"Halifax",table
+902,"Sydney",table
+903,"Tyler",table
+903,"Longview",table
+904,"Jacksonville",table
+905,"Vaughan",table
+905,"Brampton",table
+905,"Mississauga",table
+906,"Sault Ste Marie",table
+907,"Anchorage",table
+908,"Toms River",table
+908,"Elizabeth",table
+908,"Fairbanks",table
+909,"Anaheim",table
+909,"Riverside",table
+909,"Fontana",table
+910,"Fayetteville",table
+910,"Wilmington",table
+910,"Jacksonville",table
+911,"Emergency Services",table
+912,"Savannah",table
+913,"Olathe",table
+913,"Kansas City",table
+914,"Mount Vernon",table
+914,"New Rochelle",table
+914,"Yonkers",table
+915,"El Paso",table
+916,"Sacramento",table
+916,"Roseville",table
+916,"Elk Grove",table
+917,"New York City",table
+918,"Tahlequah",table
+918,"Tulsa",table
+918,"Broken Arrow",table
+919,"Durham",table
+919,"Raleigh",table
+919,"Cary",table
+920,"Appleton",table
+920,"Oshkosh",table
+920,"Green Bay",table
+925,"Antioch",table
+925,"Concord",table
+925,"Pleasanton",table
+927,"Orlando",table
+928,"Flagstaff",table
+928,"Prescott",table
+928,"Yuma",table
+929,"Bellerose",fallback
+930,"Bloomington",fallback
+931,"Clarksville",table
+934,"Babylon",fallback
+935,"San Diego",table
+936,"Nacogdoches",table
+936,"Huntsville",table
+937,"Kettering",table
+937,"Dayton",table
+937,"Springfield",table
+938,"Huntsville",table
+939,"San Juan",table
+940,"Denton",table
+941,"Sarasota",table
+947,"Southfield",table
+947,"Farmington Hills",table
+947,"Troy",table
+949,"Irvine",table
+949,"Costa Mesa",table
+949,"Newport Beach",table
+951,"Riverside",table
+951,"Temecula",table
+951,"Corona",table
+952,"Minnetonka",table
+952,"Burnsville",table
+952,"Bloomington",table
+954,"Fort Lauderdale",table
+954,"Hollywood",table
+956,"Laredo",table
+957,"Albuquerque",table
+959,"Hartford",table
+970,"Durango",table
+970,"Grand Junction",table
+971,"Gresham",table
+971,"Beaverton",table
+971,"Salem",table
+972,"Grand Prairie",table
+972,"Irving",table
+972,"Carrollton",table
+973,"Paterson",table
+973,"Newark",table
+973,"Passaic",table
+975,"Kansas City",table
+976,"General Purpose Code",table
+978,"Haverhill",table
+978,"Lowell",table
+978,"Lawrence",table
+979,"Bryan",table
+979,"College Station",table
+980,"Charlotte",table
+980,"Gastonia",table
+980,"Concord",table
+984,"Raleigh",table
+985,"Hammond",table
+986,"Boise",fallback
+989,"Alma",table
+989,"Alpena",table
+989,"Saginaw",table
+999,"General Purpose Code",table

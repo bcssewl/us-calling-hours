@@ -1,0 +1,379 @@
+code,state,state_name,cities,time_zones,overlay_complex,in_service_date
+201,NJ,New Jersey,Bayonne; Union City; Jersey City,Eastern,201/551,1947-01-01
+202,DC,District of Columbia,Washington,Eastern,202/771,1947-01-01
+203,CT,Connecticut,Danbury; Stamford; Milford,Eastern,203/475,1947-01-01
+205,AL,Alabama,Jasper; Clanton; Birmingham,Central,205/659,1947-01-01
+206,WA,Washington,Seattle; Bellingham; Vancouver,Pacific,206/360/564,1947-01-01
+207,ME,Maine,Portland,Eastern,,1947-01-01
+208,ID,Idaho,Boise; Idaho Falls; Pocatello,Mountain; Pacific,208/986,1947-01-01
+209,CA,California,Merced; Turlock; Modesto,Pacific,209/350,1958-01-01
+210,TX,Texas,San Antonio,Central,210/726,1992-11-01
+212,NY,New York,New York City; Queens; Brooklyn; Staten Island; Bellerose,Eastern,212/332/347/465/646/718/917/929,1947-01-01
+213,CA,California,Los Angeles,Pacific,213/323/738,1947-01-01
+214,TX,Texas,Dallas; Mckinney; Grand Prairie; Irving; Carrollton,Central,214/469/945/972,1947-01-01
+215,PA,Pennsylvania,Philadelphia; Levittown,Eastern,215/267/445,1947-01-01
+216,OH,Ohio,Cleveland; Euclid; Lakewood,Eastern,,1947-01-01
+217,IL,Illinois,Champaign; Decatur; Springfield,Central,217/447,1947-01-01
+218,MN,Minnesota,Duluth; Roseau; Moorhead,Central,,1947-01-01
+219,IN,Indiana,Gary; Hammond,Eastern; Central,,1948-01-01
+220,OH,Ohio,Lancaster; Athens,Eastern,220/740,2015-04-22
+223,PA,Pennsylvania,Lancaster,Eastern,223/717,2017-09-26
+224,IL,Illinois,Evanston; Arlington Heights; Skokie; Des Plaines,Central,224/847,2002-01-05
+225,LA,Louisiana,Baton Rouge,Central,,1998-08-17
+227,MD,Maryland,Silver Spring; Bethesda; Aspen Hill; Frederick; Gaithersburg; Bowie,Eastern,227/240/301,2023-06-14
+228,MS,Mississippi,Biloxi; Gulfport,Central,,1997-09-15
+229,GA,Georgia,Thomasville; Moultrie; Cairo,Eastern,,2000-08-01
+231,MI,Michigan,Grant,Eastern,,1999-06-05
+234,OH,Ohio,Akron; Canton; Youngstown,Eastern,234/330,2000-10-30
+235,MO,Missouri,Columbia,Central,235/573,2024-03-24
+239,FL,Florida,Cape Coral,Eastern,,2002-03-11
+240,MD,Maryland,Bethesda; Aspen Hill; Frederick; Silver Spring; Gaithersburg; Bowie,Eastern,227/240/301,1997-06-01
+248,MI,Michigan,Pontiac; Southfield; Farmington Hills; Troy,Eastern,248/947,1997-05-10
+251,AL,Alabama,Mobile,Central,,2001-06-18
+252,NC,North Carolina,Elizabeth City; New Bern; Rocky Mount,Eastern,,1998-03-22
+253,WA,Washington,Tacoma; Kent,Pacific,,1997-04-27
+254,TX,Texas,Eastland; Hamilton,Central,,1997-05-25
+256,AL,Alabama,Decatur; Huntsville,Central,256/938,1998-03-23
+260,IN,Indiana,Fort Wayne,Eastern,,2002-01-15
+262,WI,Wisconsin,Kenosha; Racine,Central,,1999-09-25
+267,PA,Pennsylvania,Philadelphia; Levittown,Eastern,215/267/445,1999-07-01
+269,MI,Michigan,Battle Creek; Sturgis; Allegan,Eastern,,2002-07-13
+270,KY,Kentucky,Henderson; Owensboro; Paducah,Eastern; Central,270/364,1999-04-19
+272,PA,Pennsylvania,Scranton,Eastern,272/570,2013-10-21
+274,WI,Wisconsin,Green Bay; Appleton; Oshkosh,Central,274/920,2023-05-05
+276,VA,Virginia,Danville,Eastern,,2001-09-01
+279,CA,California,Sacramento; Roseville; Elk Grove,Pacific,279/916,2018-03-10
+281,TX,Texas,Missouri City; Baytown; The Woodlands; Pasadena; Houston; Sugar Land,Central,281/346/621/713/832,1996-11-02
+283,OH,Ohio,Cincinnati; Hamilton,Eastern,283/513,2023-04-28
+301,MD,Maryland,Bethesda; Gaithersburg; Bowie; Silver Spring; Aspen Hill; Frederick,Eastern,227/240/301,1947-01-01
+302,DE,Delaware,Wilmington; Dover; Newark,Eastern,,1947-01-01
+303,CO,Colorado,Aurora; Boulder; Westminster; Denver,Mountain,303/720/983,1947-01-01
+304,WV,West Virginia,Charleston; Huntington; Parkersburg,Eastern,304/681,1947-01-01
+305,FL,Florida,Hialeah; Miami; Miami Beach,Eastern,305/645/786,1947-01-01
+307,WY,Wyoming,Gillette; Laramie; Cheyenne,Mountain,,1947-01-01
+308,NE,Nebraska,Kearney,Central; Mountain,,1955-01-01
+309,IL,Illinois,Rock Island; Pekin; Bloomington,Central,309/861,1957-01-01
+310,CA,California,Los Angeles; Compton; Beverly Hills; West Los Angeles,Pacific,310/424,1991-11-02
+312,IL,Illinois,Chicago,Central,312/773/872,1947-01-01
+313,MI,Michigan,Detroit; Dearborn,Eastern,313/679,1947-01-01
+314,MO,Missouri,St. Louis; Florissant,Central,314/557,1947-01-01
+315,NY,New York,Utica; Syracuse,Eastern,315/680,1947-01-01
+316,KS,Kansas,Wichita,Central,,1947-01-01
+317,IN,Indiana,Indianapolis,Eastern,317/463,1947-01-01
+318,LA,Louisiana,Monroe; Shreveport; Bossier City,Central,318/457,1957-01-01
+319,IA,Iowa,Iowa City; Cedar Rapids,Central,,1947-01-01
+320,MN,Minnesota,Little Falls; Alexandria,Central,,1996-03-17
+321,FL,Florida,Palm Bay; Melbourne; Orlando; Deltona; Altamonte Springs; Sanford,Eastern,321/407/689,1999-11-01
+323,CA,California,Los Angeles,Pacific,213/323/738,1998-06-13
+324,FL,Florida,Jacksonville,Eastern,324/904,2024-02-26
+325,TX,Texas,Abilene; San Angelo,Central,,2003-04-05
+326,OH,Ohio,Kettering; Dayton; Springfield,Eastern,326/937,2020-03-08
+327,AR,Arkansas,West Memphis; Jonesboro,Central,327/870,2024-02-20
+329,NY,New York,Kingston,Eastern,329/845,2023-03-24
+330,OH,Ohio,Akron; Canton; Youngstown,Eastern,234/330,1996-03-09
+331,IL,Illinois,Aurora; Wheaton; Naperville; Oswego; Roselle,Central,331/630,2007-10-07
+332,NY,New York,New York City; Queens; Brooklyn; Staten Island; Bellerose,Eastern,212/332/347/465/646/718/917/929,2017-06-10
+334,AL,Alabama,Dothan; Auburn; Montgomery,Central,334/483,1995-01-15
+336,NC,North Carolina,High Point; Kernersville; Winston-Salem,Eastern,336/743,1997-12-15
+337,LA,Louisiana,Lake Charles; Lafayette,Central,,1999-10-11
+339,MA,Massachusetts,Waltham; Weymouth; Medford,Eastern,339/781,2001-05-02
+340,VI,US Virgin Islands,Charlotte Amalie,Atlantic,,1997-06-01
+341,CA,California,Oakland; Castro Valley; Fremont; Berkeley,Pacific,341/510,2019-07-22
+346,TX,Texas,Missouri City; Baytown; The Woodlands; Pasadena; Houston; Sugar Land,Central,281/346/621/713/832,2014-07-01
+347,NY,New York,Queens; Brooklyn; Staten Island; New York City; Bellerose,Eastern,212/332/347/465/646/718/917/929,1999-10-01
+350,CA,California,Merced; Turlock; Modesto,Pacific,209/350,2022-11-28
+351,MA,Massachusetts,Haverhill; Lowell; Lawrence,Eastern,351/978,2001-05-02
+352,FL,Florida,Gainesville; Spring Hill,Eastern,,1995-12-03
+353,WI,Wisconsin,La Crosse; Madison; Janesville,Central,353/608,2023-09-15
+357,CA,California,Clovis; Fresno; Visalia,Pacific,357/559,2025-03-26
+360,WA,Washington,Bellingham; Vancouver; Seattle,Pacific,206/360/564,1995-01-15
+361,TX,Texas,Victoria; Corpus Christi,Central,,1999-02-13
+363,NY,New York,Garden City; Glen Cove; Valley Stream,Eastern,363/516,2023-01-20
+364,KY,Kentucky,Owensboro; Henderson; Paducah,Eastern; Central,270/364,2014-03-03
+369,CA,California,Santa Rosa; Fairfield; Clearlake Oaks,Pacific,369/707,2023-02-01
+380,OH,Ohio,Columbus; Westerville,Eastern,380/614,2016-02-27
+385,UT,Utah,West Valley City; West Jordan; Salt Lake City; Ogden; Provo,Mountain,385/801,2009-03-29
+386,FL,Florida,Daytona Beach,Eastern,,2001-02-15
+401,RI,Rhode Island,Warwick; Providence; Pawtucket,Eastern,,1947-01-01
+402,NE,Nebraska,Omaha; Lincoln; Columbus,Central,402/531,1947-01-01
+404,GA,Georgia,Atlanta; Sandy Springs; Marietta; Roswell,Eastern,404/470/678/770/943,1947-01-01
+405,OK,Oklahoma,Stillwater; Norman; Oklahoma City,Central,405/572,1947-01-01
+406,MT,Montana,Missoula; Billings; Helena,Mountain,,1947-01-01
+407,FL,Florida,Deltona; Altamonte Springs; Sanford; Palm Bay; Melbourne; Orlando,Eastern,321/407/689,1988-04-16
+408,CA,California,Gilroy; Los Gatos; Sunnyvale; San Jose,Pacific,408/669,1959-01-01
+409,TX,Texas,Galveston; Beaumont,Central,,1982-11-01
+410,MD,Maryland,Dundalk; Columbia; Baltimore; Ellicott City,Eastern,410/443/667,1991-10-06
+412,PA,Pennsylvania,Pittsburgh; New Castle,Eastern,412/724/878,1947-01-01
+413,MA,Massachusetts,Pittsfield; Northampton; Westfield,Eastern,,1947-01-01
+414,WI,Wisconsin,West Allis; Milwaukee,Central,,1947-01-01
+415,CA,California,San Francisco,Pacific,415/628,1947-01-01
+417,MO,Missouri,Springfield,Central,,1950-01-01
+419,OH,Ohio,Toledo,Eastern,419/567,1947-01-01
+423,TN,Tennessee,Johnson City; Kingsport; Chattanooga,Eastern; Central,423/729,1995-09-11
+424,CA,California,Compton; Beverly Hills; West Los Angeles; Los Angeles,Pacific,310/424,2006-08-26
+425,WA,Washington,Bellevue; Everett; Renton,Pacific,,1997-04-27
+430,TX,Texas,Tyler; Longview,Central,430/903,2003-02-15
+432,TX,Texas,Odessa; Midland,Central,,2003-04-05
+434,VA,Virginia,Lynchburg,Eastern,,2001-06-01
+435,UT,Utah,Cedar City; St. George,Mountain,,1997-09-21
+436,OH,Ohio,Elyria; Cleveland; Lorain,Eastern,436/440,2024-03-01
+440,OH,Ohio,Elyria; Cleveland; Lorain,Eastern,436/440,1997-08-16
+442,CA,California,Encinitas; Escondido; Carlsbad,Pacific,442/760,2009-11-21
+443,MD,Maryland,Dundalk; Baltimore; Ellicott City; Columbia,Eastern,410/443/667,1997-06-01
+445,PA,Pennsylvania,Philadelphia; Levittown,Eastern,215/267/445,2018-03-03
+447,IL,Illinois,Champaign; Decatur; Springfield,Central,217/447,2021-03-27
+448,FL,Florida,Pensacola; Tallahassee,Eastern; Central,448/850,2021-06-22
+457,LA,Louisiana,Monroe; Shreveport; Bossier City,Central,318/457,2025-09-25
+458,OR,Oregon,Eugene; Bend; Pendleton,Mountain; Pacific,458/541,2010-02-10
+463,IN,Indiana,Indianapolis,Eastern,317/463,2016-11-15
+464,IL,Illinois,Cicero; Orland Park; Berwyn; Oak Lawn,Central,464/708,2022-01-21
+465,NY,New York,New York City; Queens; Brooklyn; Staten Island; Bellerose,Eastern,212/332/347/465/646/718/917/929,2026-06-18
+469,TX,Texas,Mckinney; Grand Prairie; Irving; Dallas; Carrollton,Central,214/469/945/972,1999-07-01
+470,GA,Georgia,Atlanta; Sandy Springs; Marietta; Roswell,Eastern,404/470/678/770/943,2010-02-26
+471,MS,Mississippi,Starkville,Central,471/662,2026-01-30
+472,NC,North Carolina,Fayetteville; Wilmington; Jacksonville,Eastern,472/910,2022-10-07
+475,CT,Connecticut,Danbury; Stamford; Milford,Eastern,203/475,2009-12-12
+478,GA,Georgia,Macon,Eastern,,2000-08-01
+479,AR,Arkansas,Fayetteville; Fort Smith,Central,,2002-01-19
+480,AZ,Arizona,Scottsdale; Mesa; Phoenix,Arizona,480/602/623,1999-03-01
+483,AL,Alabama,Dothan; Auburn; Montgomery,Central,334/483,2026-02-23
+484,PA,Pennsylvania,Allentown; Bethlehem; Reading,Eastern,484/610/835,1999-06-05
+501,AR,Arkansas,Little Rock,Central,,1947-01-01
+502,KY,Kentucky,Louisville,Eastern,,1947-01-01
+503,OR,Oregon,Gresham; Beaver; Salem; Beaverton,Pacific,503/971,1947-01-01
+504,LA,Louisiana,New Orleans; Metairie; Kenner,Central,,1947-01-01
+505,NM,New Mexico,Farmington; Santa Fe; Albuquerque,Mountain,,1947-01-01
+507,MN,Minnesota,Worthington; Mankato; Austin,Central,507/924,1954-01-01
+508,MA,Massachusetts,Cambridge; Plymouth; Fall River; Framingham; Brockton,Eastern,508/774,1988-07-16
+509,WA,Washington,Yakima; Kennewick; Spokane,Pacific,,1957-01-01
+510,CA,California,Castro Valley; Fremont; Berkeley; Oakland,Pacific,341/510,1991-09-02
+512,TX,Texas,Austin,Central,512/737,1947-01-01
+513,OH,Ohio,Cincinnati; Hamilton,Eastern,283/513,1947-01-01
+515,IA,Iowa,Iowa City; Ames,Central,,1947-01-01
+516,NY,New York,Garden City; Glen Cove; Valley Stream,Eastern,363/516,1951-01-01
+517,MI,Michigan,Coldwater; Howell; Charlotte,Eastern,,1947-01-01
+518,NY,New York,Schenectady; Albany,Eastern,518/838,1947-01-01
+520,AZ,Arizona,Catalina Foothills; Tucson; Yuma,Arizona,,1995-03-19
+530,CA,California,Redding; Davis; Placerville,Pacific,530/837,1997-11-01
+531,NE,Nebraska,Omaha; Lincoln; Columbus,Central,402/531,2011-03-26
+534,WI,Wisconsin,Eau Claire; Chippewa Falls,Central,534/715,2010-08-14
+539,OK,Oklahoma,Tahlequah; Tulsa; Broken Arrow,Central,539/918,2011-04-01
+540,VA,Virginia,Blacksburg; Fredericksburg; Harrisonburg,Eastern,540/826,1995-07-15
+541,OR,Oregon,Eugene; Bend; Pendleton,Mountain; Pacific,458/541,1995-11-05
+551,NJ,New Jersey,Bayonne; Union City; Jersey City,Eastern,201/551,2001-12-29
+557,MO,Missouri,St. Louis; Florissant,Central,314/557,2022-08-12
+559,CA,California,Clovis; Fresno; Visalia,Pacific,357/559,1998-11-14
+561,FL,Florida,Delray Beach; Boca Raton; West Palm Beach,Eastern,561/728,1996-05-13
+562,CA,California,Bellflower; La Habra; Whittier,Pacific,,1997-01-25
+563,IA,Iowa,Davenport; Dubuque,Central,,2001-03-25
+564,WA,Washington,Seattle; Bellingham; Vancouver,Pacific,206/360/564,2017-08-28
+567,OH,Ohio,Toledo,Eastern,419/567,2002-01-01
+570,PA,Pennsylvania,Scranton,Eastern,272/570,1998-12-05
+571,VA,Virginia,Reston; Alexandria; Arlington,Eastern,571/703,2000-03-01
+572,OK,Oklahoma,Stillwater; Norman; Oklahoma City,Central,405/572,2021-05-24
+573,MO,Missouri,Columbia,Central,235/573,1996-01-07
+574,IN,Indiana,South Bend; Elkhart,Eastern; Central,,2002-01-15
+575,NM,New Mexico,Las Cruces; Alamogordo; Roswell,Mountain,,2007-10-07
+580,OK,Oklahoma,Lawton,Central,,1997-11-01
+582,PA,Pennsylvania,Erie,Eastern,582/814,2021-05-01
+585,NY,New York,Arcade; Rochester,Eastern,,2001-11-15
+586,MI,Michigan,Warren; Sterling Heights,Eastern,,2001-09-22
+601,MS,Mississippi,Meridian; Vicksburg; Hattiesburg; Natchez; Jackson,Central,601/769,1947-01-01
+602,AZ,Arizona,Phoenix; Scottsdale; Mesa,Arizona,480/602/623,1947-01-01
+603,NH,New Hampshire,Merrimack; Manchester; Nashua,Eastern,,1947-01-01
+605,SD,South Dakota,Sioux Falls; Rapid City,Central; Mountain,,1947-01-01
+606,KY,Kentucky,Ashland,Eastern; Central,,1955-01-01
+607,NY,New York,Elmira; Norwich; Oneonta,Eastern,,1954-01-01
+608,WI,Wisconsin,La Crosse; Madison; Janesville,Central,353/608,1955-01-01
+609,NJ,New Jersey,Sea Isle City; Woodbury; Plainsboro,Eastern,609/640,1957-01-01
+610,PA,Pennsylvania,Allentown; Bethlehem; Reading,Eastern,484/610/835,1994-01-08
+612,MN,Minnesota,Minneapolis,Central,,1947-01-01
+614,OH,Ohio,Westerville; Columbus,Eastern,380/614,1947-01-01
+615,TN,Tennessee,Murfreesboro; Nashville,Central,615/629,1954-01-01
+616,MI,Michigan,Grand Rapids; Wyoming,Eastern,,1947-01-01
+617,MA,Massachusetts,Newton; Cambridge; Boston; Quincy; Brookline,Eastern,617/857,1947-01-01
+618,IL,Illinois,Alton,Central,618/730,1947-01-01
+619,CA,California,Chula Vista; San Diego,Pacific,619/858,1982-01-01
+620,KS,Kansas,Dodge City,Central; Mountain,,2001-02-03
+621,TX,Texas,Missouri City; Baytown; The Woodlands; Pasadena; Houston; Sugar Land,Central,281/346/621/713/832,2025-01-23
+623,AZ,Arizona,Phoenix; Scottsdale; Mesa,Arizona,480/602/623,1999-03-01
+624,NY,New York,Chautauqua; Cattaraugus; Niagara Falls,Eastern,624/716,2023-11-16
+626,CA,California,Baldwin Park; Monterey Park; Pasadena,Pacific,,1997-06-14
+628,CA,California,San Francisco,Pacific,415/628,2015-03-21
+629,TN,Tennessee,Murfreesboro; Nashville,Central,615/629,2015-03-28
+630,IL,Illinois,Oswego; Naperville; Roselle; Aurora; Wheaton,Central,331/630,1996-08-03
+631,NY,New York,Babylon; Brookhaven; Brentwood,Eastern,631/934,1999-11-01
+636,MO,Missouri,St. Peters; St. Charles,Central,,1999-05-22
+640,NJ,New Jersey,Sea Isle City; Woodbury; Plainsboro,Eastern,609/640,2018-09-17
+641,IA,Iowa,Mason City,Central,,2000-07-09
+645,FL,Florida,Hialeah; Miami; Miami Beach,Eastern,305/645/786,2023-08-04
+646,NY,New York,New York City; Queens; Brooklyn; Staten Island; Bellerose,Eastern,212/332/347/465/646/718/917/929,1999-07-01
+650,CA,California,South San Francisco; Daly City; Mountain View,Pacific,,1997-08-02
+651,MN,Minnesota,St. Paul,Central,,1998-07-12
+656,FL,Florida,Tampa,Eastern,656/813,2022-02-22
+657,CA,California,Anaheim; Santa Ana; Fullerton; Garden Grove; Buena Park,Pacific,657/714,2008-09-23
+659,AL,Alabama,Birmingham; Jasper; Clanton,Central,205/659,2019-11-12
+660,MO,Missouri,Marshall,Central,,1997-10-12
+661,CA,California,Shafter; Palmdale; Santa Clarita,Pacific,,1999-02-13
+662,MS,Mississippi,Starkville,Central,471/662,1999-04-19
+667,MD,Maryland,Baltimore; Dundalk; Columbia; Ellicott City,Eastern,410/443/667,2012-03-24
+669,CA,California,San Jose; Gilroy; Los Gatos; Sunnyvale,Pacific,408/669,2012-11-20
+670,MP,Northern Mariana Islands,Saipan,Chamorro,,1997-07-01
+671,GU,Guam,Hagatna,Chamorro,,1997-07-01
+678,GA,Georgia,Atlanta; Sandy Springs; Marietta; Roswell,Eastern,404/470/678/770/943,1998-01-06
+679,MI,Michigan,Detroit; Dearborn,Eastern,313/679,2025-11-07
+680,NY,New York,Utica; Syracuse,Eastern,315/680,2017-03-11
+681,WV,West Virginia,Charleston; Huntington; Parkersburg,Eastern,304/681,2009-03-28
+682,TX,Texas,North Richland Hills; Fort Worth; Arlington,Central,682/817,2000-10-07
+684,AS,American Samoa,Pago Pago; Tafuna,Samoa,,2004-10-02
+686,VA,Virginia,Tuckahoe; Mechanicsville; Richmond,Eastern,686/804,2024-02-01
+689,FL,Florida,Orlando; Palm Bay; Melbourne; Deltona; Altamonte Springs; Sanford,Eastern,321/407/689,2019-06-04
+701,ND,North Dakota,Bismarck; Stanley; Fargo,Central; Mountain,,1947-01-01
+702,NV,Nevada,Henderson; North Las Vegas; Las Vegas,Pacific,702/725,1947-01-01
+703,VA,Virginia,Reston; Alexandria; Arlington,Eastern,571/703,1947-01-01
+704,NC,North Carolina,Charlotte; Gastonia; Concord,Eastern,704/980,1947-01-01
+706,GA,Georgia,Dahlonega; Athens; Augusta; Columbus,Eastern,706/762,1992-05-03
+707,CA,California,Fairfield; Clearlake Oaks; Santa Rosa,Pacific,369/707,1959-01-01
+708,IL,Illinois,Orland Park; Berwyn; Oak Lawn; Cicero,Central,464/708,1989-11-11
+712,IA,Iowa,Sioux City; Council Bluffs,Central,,1947-01-01
+713,TX,Texas,Pasadena; Houston; Missouri City; Baytown; The Woodlands; Sugar Land,Central,281/346/621/713/832,1947-01-01
+714,CA,California,Anaheim; Garden Grove; Buena Park; Santa Ana; Fullerton,Pacific,657/714,1951-01-01
+715,WI,Wisconsin,Eau Claire; Chippewa Falls,Central,534/715,1947-01-01
+716,NY,New York,Chautauqua; Cattaraugus; Niagara Falls,Eastern,624/716,1947-01-01
+717,PA,Pennsylvania,Lancaster,Eastern,223/717,1947-01-01
+718,NY,New York,Queens; Bellerose; Brooklyn; New York City; Staten Island,Eastern,212/332/347/465/646/718/917/929,1984-09-01
+719,CO,Colorado,Pueblo; Alamosa; Leadville,Mountain,,1988-03-05
+720,CO,Colorado,Boulder; Westminster; Denver; Aurora,Mountain,303/720/983,1998-06-01
+724,PA,Pennsylvania,New Castle; Pittsburgh,Eastern,412/724/878,1998-02-01
+725,NV,Nevada,Henderson; North Las Vegas; Las Vegas,Pacific,702/725,2014-06-03
+726,TX,Texas,San Antonio,Central,210/726,2017-10-23
+727,FL,Florida,St. Petersburg; Palm Harbor; Clearwater,Eastern,,1998-07-01
+728,FL,Florida,Delray Beach; Boca Raton; West Palm Beach,Eastern,561/728,2023-03-10
+729,TN,Tennessee,Johnson City; Kingsport; Chattanooga,Eastern; Central,423/729,2025-09-05
+730,IL,Illinois,Alton,Central,618/730,2023-07-07
+731,TN,Tennessee,Jackson,Central,,2001-02-12
+732,NJ,New Jersey,Toms River; Brick Township; Edison,Eastern,732/848,1997-06-01
+734,MI,Michigan,Westland; Canton; Livonia,Eastern,,1997-12-13
+737,TX,Texas,Austin,Central,512/737,2013-07-01
+738,CA,California,Los Angeles,Pacific,213/323/738,2024-11-01
+740,OH,Ohio,Lancaster; Athens,Eastern,220/740,1997-12-06
+743,NC,North Carolina,High Point; Kernersville; Winston-Salem,Eastern,336/743,2016-05-23
+747,CA,California,Burbank; Glendale; Calabasas; La Canada Flintridge,Pacific,747/818,2009-05-18
+748,CO,Colorado,Durango; Grand Junction,Mountain,748/970,2025-07-07
+754,FL,Florida,Coral Springs; Fort Lauderdale; Hollywood,Eastern,754/954,2001-08-01
+757,VA,Virginia,Newport News; Suffolk; Norfolk,Eastern,757/948,1996-07-01
+760,CA,California,Encinitas; Escondido; Carlsbad,Pacific,442/760,1997-03-22
+762,GA,Georgia,Athens; Augusta; Columbus; Dahlonega,Eastern,706/762,2006-05-16
+763,MN,Minnesota,Brooklyn Park; Plymouth; Maple Grove,Central,,2000-02-27
+765,IN,Indiana,Kokomo; Marion; Richmond,Eastern,,1997-02-01
+769,MS,Mississippi,Hattiesburg; Natchez; Jackson; Meridian; Vicksburg,Central,601/769,2005-03-14
+770,GA,Georgia,Atlanta; Marietta; Roswell; Sandy Springs,Eastern,404/470/678/770/943,1995-08-01
+771,DC,District of Columbia,Washington,Eastern,202/771,2021-11-09
+772,FL,Florida,Port St. Lucie,Eastern,,2002-02-11
+773,IL,Illinois,Chicago,Central,312/773/872,1996-10-12
+774,MA,Massachusetts,Framingham; Plymouth; Brockton; Cambridge; Fall River,Eastern,508/774,2001-05-02
+775,NV,Nevada,Reno; Sparks; Carson City,Mountain; Pacific,,1998-12-12
+779,IL,Illinois,Joliet; Rockford,Central,779/815,2007-03-17
+781,MA,Massachusetts,Waltham; Weymouth; Medford,Eastern,339/781,1997-09-01
+785,KS,Kansas,Abilene; Lawrence; Topeka,Central; Mountain,,1997-07-20
+786,FL,Florida,Hialeah; Miami; Miami Beach,Eastern,305/645/786,1998-03-01
+787,PR,Puerto Rico,San Juan,Atlantic,787/939,1996-03-01
+801,UT,Utah,Salt Lake City; Ogden; Provo; West Valley City; West Jordan,Mountain,385/801,1947-01-01
+802,VT,Vermont,Brattleboro; Rutland; Bennington,Eastern,,1947-01-01
+803,SC,South Carolina,Rock Hill; Columbia,Eastern,803/839,1947-01-01
+804,VA,Virginia,Tuckahoe; Mechanicsville; Richmond,Eastern,686/804,1973-06-24
+805,CA,California,Camarillo; Oxnard; Simi Valley,Pacific,805/820,1957-01-01
+806,TX,Texas,Amarillo; Lubbock,Central,,1957-01-01
+808,HI,Hawaii,Honolulu,Hawaii,,1957-01-01
+810,MI,Michigan,Flint,Eastern,,1993-12-01
+812,IN,Indiana,Evansville; Terre Haute; Bloomington,Eastern; Central,812/930,1947-01-01
+813,FL,Florida,Tampa,Eastern,656/813,1953-01-01
+814,PA,Pennsylvania,Erie,Eastern,582/814,1947-01-01
+815,IL,Illinois,Joliet; Rockford,Central,779/815,1947-01-01
+816,MO,Missouri,St. Joseph; Kansas City; Lees Summit,Central,816/975,1947-01-01
+817,TX,Texas,North Richland Hills; Fort Worth; Arlington,Central,682/817,1953-01-01
+818,CA,California,Burbank; Calabasas; La Canada Flintridge; Glendale,Pacific,747/818,1984-01-07
+820,CA,California,Camarillo; Oxnard; Simi Valley,Pacific,805/820,2018-06-30
+821,SC,South Carolina,Greenville,Eastern,821/864,2024-08-19
+826,VA,Virginia,Blacksburg; Fredericksburg; Harrisonburg,Eastern,540/826,2022-06-14
+828,NC,North Carolina,Asheville,Eastern,,1998-03-22
+830,TX,Texas,Medina,Central,,1997-07-07
+831,CA,California,Santa Cruz; Salinas,Pacific,,1998-07-11
+832,TX,Texas,Sugar Land; Missouri City; Baytown; The Woodlands; Pasadena; Houston,Central,281/346/621/713/832,1999-01-16
+835,PA,Pennsylvania,Bethlehem; Allentown; Reading,Eastern,484/610/835,2022-09-02
+837,CA,California,Redding; Davis; Placerville,Pacific,530/837,2025-01-31
+838,NY,New York,Schenectady; Albany,Eastern,518/838,2017-09-19
+839,SC,South Carolina,Rock Hill; Columbia,Eastern,803/839,2020-05-26
+840,CA,California,Anaheim; Riverside; Fontana,Pacific,840/909,2021-02-23
+843,SC,South Carolina,North Charleston; Charleston; Myrtle Beach,Eastern,843/854,1998-03-22
+845,NY,New York,Kingston,Eastern,329/845,2000-06-05
+847,IL,Illinois,Evanston; Des Plaines; Arlington Heights; Skokie,Central,224/847,1996-01-20
+848,NJ,New Jersey,Toms River; Brick Township; Edison,Eastern,732/848,2001-12-29
+850,FL,Florida,Pensacola; Tallahassee,Eastern; Central,448/850,1997-06-23
+854,SC,South Carolina,North Charleston; Charleston; Myrtle Beach,Eastern,843/854,2015-10-19
+856,NJ,New Jersey,Camden; Vineland,Eastern,,1999-06-12
+857,MA,Massachusetts,Cambridge; Quincy; Brookline; Newton; Boston,Eastern,617/857,2001-05-02
+858,CA,California,San Diego; Chula Vista,Pacific,619/858,1999-06-12
+859,KY,Kentucky,Lexington,Eastern,,2000-04-01
+860,CT,Connecticut,Bristol; Manchester; West Hartford; Hartford,Eastern,860/959,1995-08-28
+861,IL,Illinois,Rock Island; Pekin; Bloomington,Central,309/861,2023-02-24
+862,NJ,New Jersey,East Orange; Wayne; Clifton; Paterson; Newark; Passaic,Eastern,862/973,2001-12-29
+863,FL,Florida,Lakeland,Eastern,,1999-09-20
+864,SC,South Carolina,Greenville,Eastern,821/864,1995-12-03
+865,TN,Tennessee,Knoxville,Eastern,,1999-11-01
+870,AR,Arkansas,West Memphis; Jonesboro,Central,327/870,1997-04-14
+872,IL,Illinois,Chicago,Central,312/773/872,2009-11-07
+878,PA,Pennsylvania,Pittsburgh; New Castle,Eastern,412/724/878,2001-08-17
+901,TN,Tennessee,Memphis,Central,,1947-01-01
+903,TX,Texas,Tyler; Longview,Central,430/903,1990-11-04
+904,FL,Florida,Jacksonville,Eastern,324/904,1965-07-11
+906,MI,Michigan,Sault Ste Marie,Eastern; Central,,1961-03-19
+907,AK,Alaska,Anchorage,Alaska,,1957-01-01
+908,NJ,New Jersey,Toms River; Elizabeth; Fairbanks,Eastern,,1990-11-01
+909,CA,California,Anaheim; Riverside; Fontana,Pacific,840/909,1992-11-14
+910,NC,North Carolina,Fayetteville; Wilmington; Jacksonville,Eastern,472/910,1993-11-14
+912,GA,Georgia,Savannah,Eastern,,1954-01-01
+913,KS,Kansas,Olathe; Kansas City,Central,,1947-01-01
+914,NY,New York,Mount Vernon; New Rochelle; Yonkers,Eastern,,1947-01-01
+915,TX,Texas,El Paso,Central; Mountain,,1947-01-01
+916,CA,California,Sacramento; Roseville; Elk Grove,Pacific,279/916,1947-01-01
+917,NY,New York,New York City; Queens; Brooklyn; Staten Island; Bellerose,Eastern,212/332/347/465/646/718/917/929,1992-01-01
+918,OK,Oklahoma,Tahlequah; Tulsa; Broken Arrow,Central,539/918,1953-01-01
+919,NC,North Carolina,Durham; Raleigh; Cary,Eastern,919/984,1954-01-01
+920,WI,Wisconsin,Appleton; Oshkosh; Green Bay,Central,274/920,1997-07-26
+924,MN,Minnesota,Worthington; Mankato; Austin,Central,507/924,2024-08-30
+925,CA,California,Antioch; Concord; Pleasanton,Pacific,,1998-03-14
+928,AZ,Arizona,Flagstaff; Prescott; Yuma,Arizona,,2001-06-23
+929,NY,New York,New York City; Queens; Brooklyn; Staten Island; Bellerose,Eastern,212/332/347/465/646/718/917/929,2011-04-16
+930,IN,Indiana,Evansville; Terre Haute; Bloomington,Eastern; Central,812/930,2015-03-07
+931,TN,Tennessee,Clarksville,Eastern; Central,,1997-09-15
+934,NY,New York,Babylon; Brookhaven; Brentwood,Eastern,631/934,2016-07-16
+936,TX,Texas,Nacogdoches; Huntsville,Central,,2000-02-19
+937,OH,Ohio,Kettering; Dayton; Springfield,Eastern,326/937,1996-09-28
+938,AL,Alabama,Huntsville; Decatur,Central,256/938,2010-07-10
+939,PR,Puerto Rico,San Juan,Atlantic,787/939,2001-09-15
+940,TX,Texas,Denton,Central,,1997-05-25
+941,FL,Florida,Sarasota,Eastern,,1995-05-28
+943,GA,Georgia,Atlanta; Sandy Springs; Marietta; Roswell,Eastern,404/470/678/770/943,2022-03-15
+945,TX,Texas,Dallas; Mckinney; Grand Prairie; Irving; Carrollton,Central,214/469/945/972,2021-01-15
+947,MI,Michigan,Southfield; Farmington Hills; Troy; Pontiac,Eastern,248/947,2002-09-07
+948,VA,Virginia,Newport News; Suffolk; Norfolk,Eastern,757/948,2022-05-09
+949,CA,California,Irvine; Costa Mesa; Newport Beach,Pacific,,1998-04-18
+951,CA,California,Riverside; Temecula; Corona,Pacific,,2004-07-17
+952,MN,Minnesota,Minnetonka; Burnsville; Bloomington,Central,,2000-02-27
+954,FL,Florida,Fort Lauderdale; Hollywood; Coral Springs,Eastern,754/954,1995-09-11
+956,TX,Texas,Laredo,Central,,1997-07-07
+959,CT,Connecticut,Hartford; Bristol; Manchester; West Hartford,Eastern,860/959,2014-08-30
+970,CO,Colorado,Durango; Grand Junction,Mountain,748/970,1995-04-02
+971,OR,Oregon,Gresham; Beaverton; Salem; Beaver,Pacific,503/971,2000-10-01
+972,TX,Texas,Grand Prairie; Irving; Carrollton; Dallas; Mckinney,Central,214/469/945/972,1996-09-14
+973,NJ,New Jersey,Paterson; Newark; Passaic; East Orange; Wayne; Clifton,Eastern,862/973,1997-06-01
+975,MO,Missouri,Kansas City; St. Joseph; Lees Summit,Central,816/975,2023-10-13
+978,MA,Massachusetts,Haverhill; Lowell; Lawrence,Eastern,351/978,1997-09-01
+979,TX,Texas,Bryan; College Station,Central,,2000-02-19
+980,NC,North Carolina,Charlotte; Gastonia; Concord,Eastern,704/980,2001-04-01
+983,CO,Colorado,Aurora; Boulder; Westminster; Denver,Mountain,303/720/983,2022-06-17
+984,NC,North Carolina,Raleigh; Durham; Cary,Eastern,919/984,2012-04-30
+985,LA,Louisiana,Hammond,Central,,2001-02-12
+986,ID,Idaho,Boise; Idaho Falls; Pocatello,Mountain; Pacific,208/986,2017-09-05
+989,MI,Michigan,Alma; Alpena; Saginaw,Eastern,,2001-04-07
